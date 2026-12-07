@@ -1,0 +1,28 @@
+:root {
+  --bg: #dfecdc;
+  --surface: #e7f1e3;
+  --surface-shade: linear-gradient(145deg, #e2f0e4 0%, #f3e8ce 100%);
+  --surface-alt: #ddebd9;
+  --surface-tinted: #d5e7d2;
+  --forest: #0d4227;
+  --forest-mid: #167a48;
+  --forest-soft: #cdebd7;
+  --teal: #0e7490;
+  --teal-soft: #cbeaf4;
+  --amber: #e08200;
+  --amber-bright: #ffb703;
+  --amber-soft: #fae3ae;
+  --coral: #d94e34;
+  --coral-soft: #fad6cc;
+  --plum: #6d28d9;
+  --plum-soft: #e4d4fc;
+  --text: #15231b;
+  --muted: #384e41;
+  --border: #bdd4bd;
+  --danger: #b42318;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --shadow-sm: 0 8px 22px rgba(13, 66, 39, 0.12);
+  --shadow-md: 0 18px 42px rgba(13, 66, 39, 0.2);
+}
